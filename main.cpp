@@ -1,12 +1,13 @@
 #include <iostream>
 #include <string>
-using namespace std;
 
 // Assignment 1 — Cesar Flores
 // Week 1
 
 int main()
 {
+  using namespace std;
+  
   string name;
   int years = 0;
 
