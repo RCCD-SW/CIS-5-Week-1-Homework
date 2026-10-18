@@ -36,6 +36,13 @@ Work without a working video link is incomplete.
 - Discussions (every week): first post Friday, replies Sunday
 - Late: course policy (−10%/day unless stated otherwise)
 
+## Rubric (100)
+
+| Criterion | Pts |
+|-----------|----:|
+| Code submitted that does the work | 50 |
+| Video explanation | 50 |
+
 ## Getting started
 
 1. Fork this repo on GitHub.
